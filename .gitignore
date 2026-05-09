@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual env / local tooling
+.venv/
+venv/
+.env
+
+# Dataset and local data
+DATA_STD/
+DATA_STD_GRAY/
+data/
+
+# Training outputs
+runs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Local documents
+*.docx
